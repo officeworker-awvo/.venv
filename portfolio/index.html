@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio de Matthieu Gillet - Technicien Help Desk & étudiant en cybersécurité. Support IT, réseaux, SQL, Python." />
+  <meta name="author" content="Matthieu Gillet" />
+  <title>matthieu@portfolio:~$</title>
+
+  <!--FONTS-->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=VT323&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <!--STYLE-->
+
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' fill='%23050806'/><text x='1' y='13' font-size='13' fill='%2300ff66'>%3E_</text></svg>" />
+</head>
+
+<body>
+  <!--PLUIE DE CODE MATRIX-->
+  <canvas id="matrix-rain" aria-hidden="true"></canvas>
+  <div class="crt-overlay" aria-hidden="true"></div>
+
+  <!--NAVIGATION-->
+  <header class="topbar">
+    <div class="topbar__inner">
+      <div class="window-dots" aria-hidden="true">
+        <span></span><span></span><span></span>
+      </div>
+      <span class="prompt-label">matthieu@portfolio:<span class="path">~</span>$</span>
+
+      <nav class="nav" id="nav">
+        <a href="#about" class="nav__link">./about</a>
+        <a href="#skills" class="nav__link">./skills</a>
+        <a href="#projects" class="nav__link">./projects</a>
+        <a href="#parcours" class="nav__link">./parcours</a>
+        <a href="#contact" class="nav__link">./contact</a>
+      </nav>
+
+      <button id="theme-toggle" class="theme-toggle" title="Changer de teinte" aria-label="Changer la couleur du terminal">
+        <span class="theme-toggle__dot"></span> mode
+      </button>
+
+      <button id="burger" class="burger" aria-label="Menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!--HERO-->
+    <section class="hero" id="top">
+      <div class="hero__terminal">
+        <div class="hero__boot" id="boot-log" aria-hidden="true"></div>
+
+        <h1 class="glitch" data-text="MATTHIEU GILLET">MATTHIEU GILLET</h1>
+
+        <p class="hero__role">
+          &gt; <span id="typed-role"></span><span class="cursor">█</span>
+        </p>
+
+        <p class="hero__status">
+          <span class="dot dot--live"></span> DISPONIBLE&nbsp;IMMÉDIATEMENT
+        </p>
+
+        <a href="#about" class="scroll-hint" aria-label="Descendre">
+          <span>scroll</span>
+          <span class="scroll-hint__arrow">▼</span>
+        </a>
+      </div>
+    </section>
+
+    <!--ABOUT-->
+    <section class="section" id="about">
+      <div class="section__head reveal">
+        <span class="section__cmd">$ whoami</span>
+        <h2 class="section__title">&gt; à_propos</h2>
+      </div>
+
+      <div class="about">
+        <figure class="about__photo reveal">
+          <img src="assets/avatar.jpg" alt="Portrait de Matthieu Gillet" loading="lazy" />
+          <figcaption>./matthieu.jpg</figcaption>
+        </figure>
+
+        <div class="about__text reveal">
+          <p>
+            Passionné d'informatique et de <strong>cybersécurité</strong>, en formation
+            pour un Bachelor IT. Je me réoriente vers le <strong>support utilisateur</strong>
+            après 10 ans dans des environnements exigeants.
+          </p>
+          <p>
+            Profil multiculturel - <span class="hl">USA</span>,
+            <span class="hl">Polynésie française</span>, <span class="hl">Suisse</span> -
+            maîtrise de l'anglais (TOEFL 94/120) et bases solides sous Windows, SQL et Python.
+            Opérationnel et rapidement autonome.
+          </p>
+
+          <ul class="facts">
+            <li><span class="facts__key">localisation</span> Genève, Suisse</li>
+            <li><span class="facts__key">poste</span> Technicien Help Desk / Support IT</li>
+            <li><span class="facts__key">langues</span> Français (natif), Anglais (TOEFL 94)</li>
+            <li><span class="facts__key">obsessions</span> cybersécurité, réseaux, prod musicale</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!--SKILLS-->
+    <section class="section" id="skills">
+      <div class="section__head reveal">
+        <span class="section__cmd">$ cat skills.cfg</span>
+        <h2 class="section__title">&gt; stack_technique</h2>
+      </div>
+
+      <div class="skills">
+        <!--SKILL BAR (JS)-->
+        <div class="skills__bars reveal">
+          <div class="bar" data-level="80"><span class="bar__label">Support Help Desk</span><span class="bar__track"><span class="bar__fill"></span></span></div>
+          <div class="bar" data-level="100"><span class="bar__label">Microsoft Office</span><span class="bar__track"><span class="bar__fill"></span></span></div>
+          <div class="bar" data-level="80"><span class="bar__label">Windows 10 / 11</span><span class="bar__track"><span class="bar__fill"></span></span></div>
+          <div class="bar" data-level="60"><span class="bar__label">Windows Server 2025</span><span class="bar__track"><span class="bar__fill"></span></span></div>
+          <div class="bar" data-level="60"><span class="bar__label">Réseaux (TCP/IP)</span><span class="bar__track"><span class="bar__fill"></span></span></div>
+          <div class="bar" data-level="60"><span class="bar__label">SQL / SSMS</span><span class="bar__track"><span class="bar__fill"></span></span></div>
+          <div class="bar" data-level="60"><span class="bar__label">Python</span><span class="bar__track"><span class="bar__fill"></span></span></div>
+        </div>
+
+        <div class="skills__side">
+          <div class="panel reveal">
+            <h3 class="panel__title">// soft skills</h3>
+            <div class="tags">
+              <span class="tag">service client</span>
+              <span class="tag">résolution de problèmes</span>
+              <span class="tag">leadership</span>
+              <span class="tag">interculturel</span>
+              <span class="tag">documentation</span>
+            </div>
+          </div>
+
+          <div class="panel reveal">
+            <h3 class="panel__title">// certifications</h3>
+            <ul class="cert-list">
+              <li><span class="ok">[✓]</span> MOS Excel Associate</li>
+              <li><span class="ok">[✓]</span> Windows 11 Essential Training</li>
+              <li><span class="wip">[~]</span> CompTIA A+ <em>(en cours)</em></li>
+            </ul>
+          </div>
+
+          <div class="panel reveal">
+            <h3 class="panel__title">// langues</h3>
+            <ul class="cert-list">
+              <li>Français <span class="muted">█████ natif</span></li>
+              <li>Anglais <span class="muted">████░ TOEFL 94/120</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--PROJECTS-->
+    <section class="section" id="projects">
+      <div class="section__head reveal">
+        <span class="section__cmd">$ ls -la ~/projects</span>
+        <h2 class="section__title">&gt; projets</h2>
+      </div>
+
+      <div class="filters reveal" id="filters" role="tablist" aria-label="Filtrer les projets">
+        <button class="filter is-active" data-filter="all">tous</button>
+        <button class="filter" data-filter="done">fait</button>
+        <button class="filter" data-filter="wip">en cours</button>
+        <button class="filter" data-filter="todo">envisagé</button>
+      </div>
+
+      <div class="projects-grid" id="projects-grid"></div>
+    </section>
+
+    <!--PARCOURS-->
+    <section class="section" id="parcours">
+      <div class="section__head reveal">
+        <span class="section__cmd">$ git log --parcours</span>
+        <h2 class="section__title">&gt; parcours</h2>
+      </div>
+
+      <div class="timeline">
+        <article class="tl-item reveal">
+          <div class="tl-node"></div>
+          <div class="tl-card">
+            <span class="tl-date">2024 → en cours</span>
+            <h3>Technicien Support IT - Projets personnels</h3>
+            <p class="muted">Reconversion & formation pratique · Genève</p>
+            <p>Diagnostic de pannes, configuration de postes Windows 10/11, assistance à distance (TeamViewer, RDP), rédaction de docs techniques, initiation sécurité (CompTIA A+, SSMS, Oracle DB).</p>
+          </div>
+        </article>
+
+        <article class="tl-item reveal">
+          <div class="tl-node"></div>
+          <div class="tl-card">
+            <span class="tl-date">2025 → 2028</span>
+            <h3>ESTIAM - Bachelor Cybersécurité</h3>
+            <p class="muted">Bases de données Oracle, architecture réseau, sécurité des SI.</p>
+          </div>
+        </article>
+
+        <article class="tl-item reveal">
+          <div class="tl-node"></div>
+          <div class="tl-card">
+            <span class="tl-date">2024 → 2025</span>
+            <h3>BYU-Idaho (USA) - Software Development</h3>
+            <p class="muted">Python, HTML/CSS, logique algorithmique. Cert. Cybersecurity (Ensign College), SQL/SSMS.</p>
+          </div>
+        </article>
+
+        <article class="tl-item reveal">
+          <div class="tl-node"></div>
+          <div class="tl-card">
+            <span class="tl-date">2021 → 2023</span>
+            <h3>Responsable bénévole - Polynésie française</h3>
+            <p class="muted">Direction d'équipes de 8 à 15 personnes en contexte multiculturel. Communication, médiation, coordination.</p>
+          </div>
+        </article>
+
+        <article class="tl-item reveal">
+          <div class="tl-node"></div>
+          <div class="tl-card">
+            <span class="tl-date">2015 → 2025</span>
+            <h3>Paysagiste - Flore & Sens, Genève</h3>
+            <p class="muted">99% de satisfaction client. Rigueur, autonomie, gestion des priorités.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!--CONTACT-->
+    <section class="section" id="contact">
+      <div class="section__head reveal">
+        <span class="section__cmd">$ ./contact.sh</span>
+        <h2 class="section__title">&gt; contact</h2>
+      </div>
+
+      <div class="contact">
+        <ul class="contact__links reveal">
+          <li><span class="contact__key">email</span><a href="mailto:matthieu.gillet74@gmail.com">matthieu.gillet74@gmail.com</a></li>
+          <li><span class="contact__key">github</span><a href="https://github.com/officeworker-awvo" target="_blank" rel="noopener">github.com/officeworker-awvo</a></li>
+          <li><span class="contact__key">linkedin</span><a href="https://www.linkedin.com/in/matthieu-gillet-swiss/" target="_blank" rel="noopener">.linkedin.com/in/matthieu-gillet-swiss/</a></li>
+          <li><span class="contact__key">tel</span><a href="tel:+33669192294">+33 6 69 19 22 94</a></li>
+        </ul>
+
+        <!--FORMULAIRE-->
+        <div class="contact__form reveal">
+          <div class="form-line"><label for="c-name">~/nom</label><input id="c-name" type="text" placeholder="ton nom" autocomplete="name" /></div>
+          <div class="form-line"><label for="c-msg">~/message</label><textarea id="c-msg" rows="3" placeholder="ton message..."></textarea></div>
+          <button id="send-mail" class="btn btn--solid" type="button">&gt; envoyer</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!--FOOTER-->
+  <footer class="footer">
+    <pre class="ascii" aria-hidden="true">
+   ___  _ _ _      _   
+  / __|(_) | | ___| |_ 
+ | (_ || | | |/ -_)  _|
+  \___||_|_|_|\___|\__|
+    </pre>
+    <p>codé à la main / IA en <span class="hl">HTML · CSS · JS</span> - Matthieu Gillet &copy; <span id="year"></span></p>
+    <p class="muted">$ exit 0</p>
+  </footer>
+
+  <div class="modal" id="reader" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="reader-title">
+    <div class="modal__box">
+      <div class="modal__bar">
+        <div class="window-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+        <span class="modal__file" id="reader-title">cat project.md</span>
+        <button class="modal__close" id="reader-close" aria-label="Fermer">✕</button>
+      </div>
+      <div class="modal__body markdown" id="reader-body"></div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
